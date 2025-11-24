@@ -1,0 +1,28 @@
+{
+  "name": "express-refactoring-exercise",
+  "version": "1.0.0",
+  "description": "A badly structured Express server for refactoring practice",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "refactoring",
+    "exercise"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.25",
+    "express": "^5.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "uuid": "^13.0.0",
+    "zod": "^4.1.13"
+  }
+}
